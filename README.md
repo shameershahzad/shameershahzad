@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  Full Stack AI Developer building end-to-end applications that combine modern web development with AI/ML and automation.
+  Full Stack AI Developer building end-to-end applications that combine modern web development, AI/ML, and automation.
 </p>
 
 <p align="center">
-  Backend & AI Developer at Gobind Trades, building AI-driven backend systems. Also working on Sentra Security Platform as my Final Year Project.
+  Previously worked at Gobind Trades, contributing to AI-driven projects across frontend, backend, and AI development. Also completed an AI/ML Engineering internship at Ebryx. Currently developing Sentra Security Platform as my Final Year Project.
 </p>
 
 <p align="center">
@@ -112,9 +112,9 @@
 
 ### Experience
 
-- **Python Backend & Hermes AI Developer · Gobind Trades** - *Sep 2026 – Present*
-  - Working on backend systems and AI-driven tooling using Python, FastAPI, and PostgreSQL
-  - Contributing to agentic AI infrastructure supporting internal automation and workflows
+- **Full Stack AI Developer · Gobind Trades** - *Sep 2026 – Nov 2026*
+  - Contributed to internal company projects involving frontend, backend, and AI development
+  - Developed AI-driven applications, backend systems, and agentic AI workflows using Python and modern development technologies
 
 - **AI/ML Engineer Intern · Ebryx (Pvt) Ltd** - *Oct 2025 – Sep 2026*
   - Built agentic AI workflows and automation pipelines using n8n, Zapier, LangChain, and Llama 3.2 via FastAPI
