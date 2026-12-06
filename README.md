@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Previously worked at Gobind Trades, contributing to AI-driven projects across frontend, backend, and AI development. Also completed an AI/ML Engineering internship at Ebryx. Currently developing Sentra Security Platform as my Final Year Project.
+ Worked at Gobind Trades and Ebryx, gaining experience in AI engineering, full-stack development, and machine learning. Currently building Sentra Security Platform as my Final Year Project.
 </p>
 
 <p align="center">
